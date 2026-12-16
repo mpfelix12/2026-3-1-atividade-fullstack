@@ -1,0 +1,8 @@
+
+node_modules/
+api/node_modules/
+web/node_modules/
+web/.next/
+.env
+api/.env
+web/.env*
