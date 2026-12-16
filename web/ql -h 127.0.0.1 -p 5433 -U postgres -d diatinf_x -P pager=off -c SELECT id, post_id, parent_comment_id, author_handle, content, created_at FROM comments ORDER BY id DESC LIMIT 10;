@@ -1,0 +1,7 @@
+ id | post_id | parent_comment_id | author_handle |            content             |         created_at         
+----+---------+-------------------+---------------+--------------------------------+----------------------------
+  3 |       1 |                 1 | @mariasilda   | Valeu, Pedro!                  | 2026-12-16 00:47:12.502428
+  2 |       1 |                   | @joaosouza    | Ficou muito bom mesmo!         | 2026-12-16 00:46:02.86163
+  1 |       1 |                   | @pedrolima    | Sensacional, Maria! Quero ver. | 2026-12-16 00:41:17.530912
+(3 rows)
+

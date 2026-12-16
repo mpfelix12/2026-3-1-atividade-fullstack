@@ -1,30 +1,32 @@
-# 2026.3.1 - POS - Frondend web e Backend api restfull
+# 2026.3.1 - POS - Frontend Web e Backend API RESTful
 
-## Informações gerais
-
-- **Público alvo**: alunos da disciplina de **Programação orientada a serviços** do curso de [Infoweb](https://diatinf.ifrn.edu.br/cursos/tecnico-em-informatica-para-internet/) na [DIATINF](https://diatinf.ifrn.edu.br/) no [CNAT-IFRN](https://portal.ifrn.edu.br/campus/natalcentral/)
-- **Professor**: [L A Minora](https://github.com/leonardo-minora/)
-- **Objetivo**:
-  1. Atividade avaliativa para construção de aplicativo com frontend web e backend api restfull
-
-[A descrição da atividade](atividade.md)
-
----
 ## Relato da atividade
-Nome do aluno e seu link do linkedin e github
+
+**Aluna:** Maria Paula Felix dos Santos Cunha
+
+**GitHub:** [mpfelix12](https://github.com/mpfelix12)
+
+**LinkedIn:** [Meu perfil](https://www.linkedin.com/in/maria-paula-felix-984287436/)
 
 ### Componentes e tecnologias
 
-quais tecnologia utilizdas?
+O projeto DIATINF X será desenvolvido utilizando as seguintes tecnologias:
+
+- **Frontend:** Next.js e TypeScript.
+- **Estilização:** Tailwind CSS e shadcn/ui.
+- **Backend:** Node.js e Express.
+- **Linguagem:** TypeScript.
+- **Banco de dados:** PostgreSQL.
+- **Comunicação:** API RESTful.
+
+A interface será desenvolvida com abordagem Mobile First, utilizando como referência a identidade visual da DIATINF.
 
 ### Agente de IA
 
-Qual e como utilizou a IA?
-
+Foi utilizado o ChatGPT como ferramenta de apoio durante o desenvolvimento do projeto, auxiliando na escolha das tecnologias, organização da estrutura, criação dos códigos, identificação e correção de erros e orientação passo a passo na implementação das funcionalidades.
 
 ### Execução do projeto
 
-como executar o projeto?
-vídeo do projeto em execução
+As instruções para instalação e execução serão documentadas após a conclusão do desenvolvimento.
 
----
+**Vídeo do projeto em execução:** será adicionado após a gravação e publicação no GitHub.
